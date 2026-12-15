@@ -1,24 +1,20 @@
 # Sarana Medika Clinic App — Sprint 1
 
-This repository contains the Sprint 1 implementation for the DEPD project. The source is organized into three applications:
-
-- `user-side-frontend/` — patient-facing React + TypeScript application.
-- `dashboard/frontend/` — clinic staff dashboard.
-- `dashboard/backend/` — Express + TypeScript API, Prisma schema, and PostgreSQL migrations.
+This public repository provides the Sprint 1 project source as a ZIP archive: [Download clinic-app-sprint-1-source.zip](clinic-app-sprint-1-source.zip). The archive contains the patient web app, clinic dashboard, and API source.
 
 ## Sprint 1 changes
 
-- Added Indonesian form validation for patient login and registration.
-- Added an actionable empty state for doctor search.
-- Displayed consultation fees in queue confirmation.
-- Prevented patients from creating a second active queue, including an API-side conflict response.
-- Distinguished check-in time from estimated call time.
-- Added patient cancellation for waiting queues, with confirmation and API validation.
+- Indonesian login and registration validation.
+- Doctor search empty state with a clear-search action.
+- Consultation fee shown during queue confirmation.
+- Duplicate active queue prevention in the UI and API.
+- Separate check-in and estimated call times.
+- Patient cancellation for a waiting queue.
 
 ## Run locally
 
-Install dependencies in each app directory, configure environment variables using the `.env.example` files, and start the backend and frontends using their package scripts. The backend requires PostgreSQL and the Prisma migrations in `dashboard/backend/prisma/migrations/`.
+Extract the ZIP, then install dependencies in each app directory. Configure environment variables from the `.env.example` files. The backend requires PostgreSQL and the Prisma migrations under `dashboard/backend/prisma/migrations/`.
 
-## Sprint status
+## Sprint verification
 
-Code changes are implemented. The full end-to-end Sprint 1 flow still needs to be run against a configured local database and recorded in `SPRINT-1.md`; do not treat the backlog as fully verified until then.
+The implementation is in place, but end-to-end verification against a configured local database is still pending. See `SPRINT-1.md` in the archive for backlog status and the verification checklist.
